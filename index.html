@@ -1,0 +1,22 @@
+let planMsg = 'مثال للوصول للموزونة: ';
+    let parts = [];
+    if(requiredSecondary!==null) parts.push(الثانوية ≥ ${requiredSecondary});
+    if(requiredQudrat!==null) parts.push(القدرات ≥ ${requiredQudrat});
+    if(requiredTahseeli!==null) parts.push(التحصيلي ≥ ${requiredTahseeli});
+    if(parts.length>0) planMsg += parts.join(' و ');
+    else planMsg='تم إدخال كل الدرجات بالفعل';
+
+    resultDiv.innerHTML = planMsg;
+  } else {
+    resultDiv.innerHTML = message;
+  }
+}
+
+// التحديث عند أي إدخال
+[targetInput, secondaryInput, qudratInput, tahseeliInput].forEach(input=>{
+  input.addEventListener('input', updateWeighted);
+});
+</script>
+
+</body>
+</html>
